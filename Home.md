@@ -1,7 +1,7 @@
 # Install code generator
 
 ```
-dotnet tool install --global Enigmatry.Entry.CodeGeneration.Tools
+dotnet tool install -g --add-source https://api.nuget.org/v3/index.json --ignore-failed-sources Enigmatry.Entry.CodeGeneration.Tools
 ```
 
 # Add package to project
@@ -38,5 +38,5 @@ public class ProjectConfiguration : IFormComponentConfiguration<Project>
 # Run the code generator
 
 ```
-enigmatry-codegen --source-assembly .\Customer.Project.CodeGeneration.Setup\bin\Debug\net6.0\Customer.Project.CodeGeneration.Setup.dll --destination-directory .\customer-project-app\src\app\features
+entry-codegen --source-assembly .\Customer.Project.CodeGeneration.Setup\bin\Debug\net6.0\Customer.Project.CodeGeneration.Setup.dll --destination-directory .\customer-project-app\src\app\features
 ```
