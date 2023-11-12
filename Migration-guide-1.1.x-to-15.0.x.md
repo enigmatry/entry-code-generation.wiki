@@ -1,4 +1,4 @@
-### Upgrade angular building blocks and code generator packages to v15.0.x
+Upgrade angular building blocks and code generator packages to v15.0.x
 
 ```diff
 -    "@enigmatry/entry-components": "1.15.1-preview.xx",
